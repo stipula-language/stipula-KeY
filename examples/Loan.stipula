@@ -2,7 +2,7 @@ stipula Loan {
     fields interest_rate, amount
     init Start
 
-    agreement (Client, Bank)(interest_rate, amount) {
+    agreement (Client, Bank) {
     	Client, Bank: interest_rate, amount
     } => @Start
 
